@@ -66,11 +66,11 @@ Before picking palette, density, or layout, consult [references/culture-matrix.m
 
 ---
 
-## 4. Optional `ui-ux-pro-max` Pairing Search
+## 4. Bundled `ui-ux-pro-max` Pairing Search
 
-If the `ui-ux-pro-max` companion skill is installed in your harness, you can query its local typography database for additional verified Google Fonts pairings:
+This plugin bundles `ui-ux-pro-max` directly under `skills/ui-ux-pro-max/`. Query its local typography database for additional verified Google Fonts pairings:
 ```bash
-python "<ui-ux-pro-max-dir>/scripts/search.py" "<mood or industry>" --domain typography
-python "<ui-ux-pro-max-dir>/scripts/search.py" "<type style>" --domain google-fonts
+python "<plugin-root>/skills/ui-ux-pro-max/scripts/search.py" "<mood or industry>" --domain typography
+python "<plugin-root>/skills/ui-ux-pro-max/scripts/search.py" "<type style>" --domain google-fonts
 ```
 Always pair search results with the script and cultural rules above before locking the Self-Prompt Contract.

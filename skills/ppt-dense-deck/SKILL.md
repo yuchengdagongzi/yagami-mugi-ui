@@ -65,7 +65,7 @@ Apply `ui-typography-culture` rules specifically tuned for 16:9 high-density dec
 
 ## 4. Narrative Strategy & Cultural Deck Adaptation
 
-Pick a narrative arc suited to the audience (YC Seed 10-slide, Duarte Sparkline, Sales Pitch, QBR, Board Meeting, Technical Defense) and adapt to culture:
+Consult the bundled sibling `../slides/references/slide-strategies.md` and `../slides/references/copywriting-formulas.md` for narrative arcs (YC Seed 10-slide, Duarte Sparkline, Sales Pitch, QBR, Board Meeting, Technical Defense), then adapt to culture:
 
 - **中文高管汇报 / 大厂述职 / 商业方案 (Chinese Executive)**:
   - **金字塔原理 · 结论先行**：第 2 页直接放全篇核心结论 Bento 总览（Executive Summary），再按 MECE 拆解现状→归因→方案→ROI→排期。
