@@ -1,0 +1,15 @@
+# DeepSeek Harness (DSH) Cordis bundle patch for yagami-mugi-ui.
+# Registers an isolated filesystem skill provider pointing at this package's bundled skills/
+# without overriding or clobbering the host's default skill-filesystem roots.
+- insert:
+    - id: yagami-mugi-ui-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: yagami-mugi-ui
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(
+          process.getBuiltinModule('node:path').dirname(
+            process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('yagami-mugi-ui/package.json')
+          ),
+          'skills'
+        )

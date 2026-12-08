@@ -1,0 +1,45 @@
+{
+  "name": "yagami-mugi-ui",
+  "version": "1.0.0",
+  "description": "Frontend UI, design system, and tight-whitespace PPT studio plugin with grill-me discovery, self-prompt contracts, multi-option selection, cross-cultural typography, modern web & React performance checks, and dual de-slop.",
+  "author": {
+    "name": "yuchengdagongzi",
+    "url": "https://github.com/yuchengdagongzi"
+  },
+  "homepage": "https://github.com/yuchengdagongzi/yagami-mugi-ui",
+  "repository": "https://github.com/yuchengdagongzi/yagami-mugi-ui",
+  "license": "MIT",
+  "keywords": [
+    "ui-design",
+    "frontend",
+    "typography",
+    "ppt",
+    "slides",
+    "grill-me",
+    "de-slop",
+    "humanizer",
+    "react"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Yagami Mugi UI",
+    "shortDescription": "Grill-first UI, cross-cultural typography, and tight-whitespace PPT studio",
+    "longDescription": "Yagami Mugi UI combines relentless grill-me interviewing, self-prompt compilation, multi-option visual selection, expressive CJK/multilingual typography, low-whitespace high-density PPT layouts, modern web and React standards, visual de-slop, and humanizer copywriting.",
+    "developerName": "yuchengdagongzi",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "帮我从零设计一个前端页面，先追问清需求再给 3 套差异方案让我选",
+      "做一份少留白高密度的 16:9 HTML/PPT 汇报文稿",
+      "给这个页面做视觉 de-slop 和文案去 AI 味"
+    ],
+    "websiteURL": "https://github.com/yuchengdagongzi/yagami-mugi-ui",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png",
+    "screenshots": []
+  }
+}

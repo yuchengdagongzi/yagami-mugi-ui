@@ -1,0 +1,18 @@
+{
+  "name": "yagami-mugi-ui",
+  "displayName": "Yagami Mugi UI",
+  "version": "1.0.0",
+  "description": "Frontend UI, design system, and tight-whitespace PPT studio plugin. Interviews relentlessly before coding, compiles a self-prompt contract, presents distinct visual options, adapts typography and culture, and runs visual + copy de-slop checks.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "帮我从零设计一个前端页面：先反复追问我直到需求清晰，再给 3 套差异明显的视觉方案让我选",
+    "做一份少留白、高信息密度的 16:9 HTML/PPT 演示文稿，按中文高管汇报结构排布",
+    "给当前前端页面做一轮深度去 AI 味：视觉减法 + 中英文案润色 + 字体与性能核查"
+  ],
+  "author": {
+    "name": "yuchengdagongzi",
+    "url": "https://github.com/yuchengdagongzi"
+  },
+  "homepage": "https://github.com/yuchengdagongzi/yagami-mugi-ui",
+  "repository": "https://github.com/yuchengdagongzi/yagami-mugi-ui"
+}

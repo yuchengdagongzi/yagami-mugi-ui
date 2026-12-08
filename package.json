@@ -1,0 +1,44 @@
+{
+  "name": "yagami-mugi-ui",
+  "version": "1.0.0",
+  "description": "Frontend UI, cross-cultural typography, and tight-whitespace PPT studio plugin for Antigravity, Claude Code, Codex, and DeepSeek Harness.",
+  "license": "MIT",
+  "author": "yuchengdagongzi <https://github.com/yuchengdagongzi>",
+  "homepage": "https://github.com/yuchengdagongzi/yagami-mugi-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuchengdagongzi/yagami-mugi-ui.git"
+  },
+  "keywords": [
+    "ui-design",
+    "frontend",
+    "typography",
+    "ppt",
+    "slides",
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "deepseek-harness"
+  ],
+  "files": [
+    "assets",
+    "agents",
+    "rules",
+    "skills",
+    "plugin.json",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".antigravity-plugin",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".dsh-plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./.dsh-plugin/cordis.patch.yml"
+    }
+  }
+}

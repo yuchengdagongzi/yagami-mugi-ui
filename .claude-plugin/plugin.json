@@ -1,0 +1,23 @@
+{
+  "name": "yagami-mugi-ui",
+  "description": "Frontend UI, design system, and tight-whitespace PPT studio plugin: relentless grill-me discovery, self-prompt contract, multi-option user selection, expressive cross-cultural typography, modern web & React practices, and dual visual/copy de-slop.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yuchengdagongzi",
+    "url": "https://github.com/yuchengdagongzi"
+  },
+  "homepage": "https://github.com/yuchengdagongzi/yagami-mugi-ui",
+  "repository": "https://github.com/yuchengdagongzi/yagami-mugi-ui",
+  "license": "MIT",
+  "keywords": [
+    "ui-design",
+    "frontend",
+    "typography",
+    "ppt",
+    "slides",
+    "grill-me",
+    "de-slop",
+    "humanizer",
+    "react"
+  ]
+}

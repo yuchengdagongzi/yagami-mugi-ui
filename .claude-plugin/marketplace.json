@@ -1,0 +1,20 @@
+{
+  "name": "yagami-mugi-ui",
+  "description": "Yagami Mugi UI frontend UI, typography, and tight-whitespace PPT design studio plugin",
+  "owner": {
+    "name": "yuchengdagongzi",
+    "url": "https://github.com/yuchengdagongzi"
+  },
+  "plugins": [
+    {
+      "name": "yagami-mugi-ui",
+      "description": "Frontend UI, design system, and tight-whitespace PPT studio: grill-me discovery, self-prompting, multi-option choice, cross-cultural typography, modern web & React standards, and visual/copy de-slop.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "yuchengdagongzi",
+        "url": "https://github.com/yuchengdagongzi"
+      }
+    }
+  ]
+}
